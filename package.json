@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@ai-sdk/google": "^1.2.19",
+    "@ai-sdk/google": "^4.0.64",
     "@clerk/nextjs": "^6.22.0",
     "@heygen/streaming-avatar": "^2.0.16",
     "@radix-ui/react-alert-dialog": "^1.1.14",
@@ -18,7 +18,7 @@
     "@radix-ui/react-separator": "^1.1.7",
     "@radix-ui/react-slot": "^1.2.3",
     "ahooks": "^3.8.5",
-    "ai": "^4.3.16",
+    "ai": "^7.0.93",
     "appwrite": "^18.1.1",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
